@@ -1,0 +1,264 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 960
+Timer: 100.0
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2.37,1.97,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:27.51,0:00:28.84,Default,,0,0,0,,Brother!
+Dialogue: 0,0:00:40.05,0:00:41.63,Default,,0,0,0,,Ringlin, is that you?
+Dialogue: 0,0:01:25.46,0:01:26.50,Default,,0,0,0,,Who's there?
+Dialogue: 0,0:01:45.05,0:01:46.26,Default,,0,0,0,,{\an8}So, Whitley…
+Dialogue: 0,0:01:47.01,0:01:51.22,Default,,0,0,0,,{\an8}About last night… I'm sorry.\NI should never have tried to save y--
+Dialogue: 0,0:01:51.30,0:01:53.76,Default,,0,0,0,,No, that sounds stupid.
+Dialogue: 0,0:01:53.84,0:01:56.30,Default,,0,0,0,,Here we go. Hey, Whitley. I was wrong.
+Dialogue: 0,0:01:56.38,0:01:59.46,Default,,0,0,0,,I really could live with myself\Nif something happened to yo--
+Dialogue: 0,0:01:59.55,0:02:00.97,Default,,0,0,0,,No, that's worse.
+Dialogue: 0,0:02:01.05,0:02:02.59,Default,,0,0,0,,Whitley-- Oof!
+Dialogue: 0,0:02:06.17,0:02:08.84,Default,,0,0,0,,- Something you want to say to me?\N- Uh, no, no.
+Dialogue: 0,0:02:09.51,0:02:11.30,Default,,0,0,0,,Well, we're here.
+Dialogue: 0,0:02:11.38,0:02:13.13,Default,,0,0,0,,That's Cape Gala?
+Dialogue: 0,0:02:13.21,0:02:15.09,Default,,0,0,0,,That's a Romari settlement.
+Dialogue: 0,0:02:15.17,0:02:18.34,Default,,0,0,0,,All these people are trying\Nto escape the cruelty of the Lions.
+Dialogue: 0,0:02:18.42,0:02:21.42,Default,,0,0,0,,Cape Gala is beyond the wall,\Nin the lap of luxury.
+Dialogue: 0,0:02:32.30,0:02:36.09,Default,,0,0,0,,The Sky Stable. Home to the Horselords.
+Dialogue: 0,0:02:37.05,0:02:40.51,Default,,0,0,0,,You'll find help for your people here,\NBaron Ewan. I'm sure of it.
+Dialogue: 0,0:02:40.59,0:02:43.22,Default,,0,0,0,,And with any luck,\Nwe'll catch ourselves a Lion.
+Dialogue: 0,0:02:43.30,0:02:46.13,Default,,0,0,0,,If Lucas is heading south,\Nhe has to be here.
+Dialogue: 0,0:02:46.21,0:02:49.59,Default,,0,0,0,,If we don't find him now,\Nwe could lose Gretchen for good.
+Dialogue: 0,0:02:50.63,0:02:54.84,Default,,0,0,0,,Manfred! Manfred, stop! Manfred, wait!\NManfred, you're making a mistake!
+Dialogue: 0,0:02:54.92,0:02:57.84,Default,,0,0,0,,I can't let my brother's death\Ngo unpunished!
+Dialogue: 0,0:02:57.92,0:03:01.17,Default,,0,0,0,,- This is exactly what Leopold wants!\N- Stand aside.
+Dialogue: 0,0:03:18.21,0:03:19.25,Default,,0,0,0,,I'm sorry.
+Dialogue: 0,0:03:26.71,0:03:28.75,Default,,0,0,0,,Move, boy!
+Dialogue: 0,0:03:28.84,0:03:29.88,Default,,0,0,0,,Manfred!
+Dialogue: 0,0:03:30.63,0:03:32.42,Default,,0,0,0,,Pathetic lump.
+Dialogue: 0,0:03:41.09,0:03:42.51,Default,,0,0,0,,Manfred!
+Dialogue: 0,0:03:42.59,0:03:45.88,Default,,0,0,0,,Manfred! Now, stop! Think about this.
+Dialogue: 0,0:03:47.17,0:03:49.21,Default,,0,0,0,,Thinking time is over.
+Dialogue: 0,0:03:49.30,0:03:51.55,Default,,0,0,0,,We will avenge Mikkel.
+Dialogue: 0,0:03:51.63,0:03:53.84,Default,,0,0,0,,But first, we strategize.
+Dialogue: 0,0:03:53.92,0:03:58.25,Default,,0,0,0,,We plan the attack,\Nthen we take the fight to the Lion.
+Dialogue: 0,0:04:15.01,0:04:16.18,Default,,0,0,0,,Lord Conrad.
+Dialogue: 0,0:04:16.26,0:04:17.39,Default,,0,0,0,,Broghan!
+Dialogue: 0,0:04:20.63,0:04:21.80,Default,,0,0,0,,Welcome!
+Dialogue: 0,0:04:22.63,0:04:26.21,Default,,0,0,0,,What good fortune brings\Nsuch an array of Werelords to my door?
+Dialogue: 0,0:04:26.30,0:04:27.22,Default,,0,0,0,,Baron Ewan.
+Dialogue: 0,0:04:27.71,0:04:29.29,Default,,0,0,0,,Lady Whitley.
+Dialogue: 0,0:04:29.38,0:04:32.80,Default,,0,0,0,,Last time I saw you, you were knee-high,\Nplaying swords with wooden sticks.
+Dialogue: 0,0:04:32.88,0:04:34.84,Default,,0,0,0,,Mm. I prefer a staff these days.
+Dialogue: 0,0:04:39.71,0:04:40.63,Default,,0,0,0,,Your Highness.
+Dialogue: 0,0:04:40.71,0:04:41.84,Default,,0,0,0,,It's Drew.
+Dialogue: 0,0:04:41.92,0:04:43.59,Default,,0,0,0,,- King Drew.\N- Just Drew.
+Dialogue: 0,0:04:43.67,0:04:45.09,Default,,0,0,0,,Drew the Just.
+Dialogue: 0,0:04:45.17,0:04:47.21,Default,,0,0,0,,No, just… Never mind.
+Dialogue: 0,0:04:47.30,0:04:51.38,Default,,0,0,0,,Well, however you like to be addressed,\Nthe Horselords are at your command.
+Dialogue: 0,0:04:51.46,0:04:53.29,Default,,0,0,0,,We were loyal supporters of your father.
+Dialogue: 0,0:04:53.38,0:04:56.17,Default,,0,0,0,,Anything you need,\Nname it, and it's yours.
+Dialogue: 0,0:04:56.26,0:04:59.68,Default,,0,0,0,,Listen, Prince Lucas was heading this way.\NWe need to find him.
+Dialogue: 0,0:04:59.76,0:05:01.97,Default,,0,0,0,,And I will give you every assistance.
+Dialogue: 0,0:05:02.05,0:05:05.63,Default,,0,0,0,,All I ask in exchange\Nis that you accept our hospitality.
+Dialogue: 0,0:05:05.71,0:05:06.54,Default,,0,0,0,,Guards!
+Dialogue: 0,0:05:07.38,0:05:10.13,Default,,0,0,0,,You heard our king.\NWe may have a surprise visitor.
+Dialogue: 0,0:05:10.21,0:05:11.17,Default,,0,0,0,,Scour the city.
+Dialogue: 0,0:05:14.67,0:05:17.59,Default,,0,0,0,,If Lucas is here,\NI will deliver him to you.
+Dialogue: 0,0:05:17.67,0:05:18.59,Default,,0,0,0,,Thank you.
+Dialogue: 0,0:05:18.67,0:05:22.71,Default,,0,0,0,,We'd be very grateful\Nfor a place to rest in the meantime.
+Dialogue: 0,0:05:22.80,0:05:24.22,Default,,0,0,0,,Allow me.
+Dialogue: 0,0:05:26.26,0:05:27.09,Default,,0,0,0,,What?
+Dialogue: 0,0:05:33.71,0:05:37.71,Default,,0,0,0,,The Sky Stable\Nis a palace of peace and comfort.
+Dialogue: 0,0:05:38.30,0:05:40.72,Default,,0,0,0,,While the guards do their work outside,
+Dialogue: 0,0:05:40.80,0:05:43.01,Default,,0,0,0,,you must relax, feast,
+Dialogue: 0,0:05:43.09,0:05:46.01,Default,,0,0,0,,and be entertained\Nby the Sky Stable races.
+Dialogue: 0,0:05:46.09,0:05:48.97,Default,,0,0,0,,My father loved to tell us\Nabout the time he raced here.
+Dialogue: 0,0:05:49.05,0:05:51.18,Default,,0,0,0,,He came a close second\Nto Lorimer the Stallion.
+Dialogue: 0,0:05:51.26,0:05:53.72,Default,,0,0,0,,He came last. It was a two-horse race.
+Dialogue: 0,0:05:53.80,0:05:57.34,Default,,0,0,0,,Bergan wasn't the only one.\NWergar himself raced here.
+Dialogue: 0,0:06:06.51,0:06:08.01,Default,,0,0,0,,Your weapons, please.
+Dialogue: 0,0:06:15.05,0:06:16.43,Default,,0,0,0,,I'm gonna hold on to mine.
+Dialogue: 0,0:06:16.51,0:06:19.30,Default,,0,0,0,,I'm sure you understand, Lord Conrad.
+Dialogue: 0,0:06:19.38,0:06:21.63,Default,,0,0,0,,Forgive my friends.
+Dialogue: 0,0:06:21.71,0:06:24.13,Default,,0,0,0,,The Sky Stable\Nis a palace of peace, Whitley.
+Dialogue: 0,0:06:24.21,0:06:27.34,Default,,0,0,0,,- No weapons allowed.\N- Even the king's personal guard?
+Dialogue: 0,0:06:27.42,0:06:30.09,Default,,0,0,0,,I will find the Lion\Nand the Lady Gretchen.
+Dialogue: 0,0:06:30.17,0:06:33.80,Default,,0,0,0,,But I must insist\Nyou accept my hospitality in full.
+Dialogue: 0,0:06:34.38,0:06:37.84,Default,,0,0,0,,Of course. Our weapons\Nare in your care until we leave.
+Dialogue: 0,0:06:37.92,0:06:38.75,Default,,0,0,0,,All of them.
+Dialogue: 0,0:06:46.13,0:06:49.51,Default,,0,0,0,,We didn't tell him about Gretchen.\NHow does he know she's with Lucas?
+Dialogue: 0,0:06:49.59,0:06:52.92,Default,,0,0,0,,Now, prepare to follow\Nin your father's footsteps.
+Dialogue: 0,0:06:55.59,0:06:59.26,Default,,0,0,0,,Nobody has ever won against a Horselord,\Napart from one.
+Dialogue: 0,0:06:59.76,0:07:01.59,Default,,0,0,0,,That's right. Wergar.
+Dialogue: 0,0:07:01.67,0:07:04.67,Default,,0,0,0,,He was just a little older than you\Nwhen he challenged my father
+Dialogue: 0,0:07:04.76,0:07:06.47,Default,,0,0,0,,to a private race and won.
+Dialogue: 0,0:07:06.96,0:07:10.50,Default,,0,0,0,,The Sky Stable has yet to see a rematch,\Nuntil now.
+Dialogue: 0,0:07:10.59,0:07:14.42,Default,,0,0,0,,Drew, we need to find Lucas.\NWe should be leading the search ourselves.
+Dialogue: 0,0:07:14.51,0:07:15.84,Default,,0,0,0,,As you wish.
+Dialogue: 0,0:07:15.92,0:07:17.63,Default,,0,0,0,,But first, we race.
+Dialogue: 0,0:07:17.71,0:07:21.54,Default,,0,0,0,,After all, we may never get\Nanother chance to test the great Wolf.
+Dialogue: 0,0:07:21.63,0:07:23.63,Default,,0,0,0,,Challenge accepted.
+Dialogue: 0,0:07:23.71,0:07:26.04,Default,,0,0,0,,Excellent! Follow me.
+Dialogue: 0,0:07:27.76,0:07:29.30,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:07:29.38,0:07:32.13,Default,,0,0,0,,If we want his help,\Nwe're gonna have to play by his rules.
+Dialogue: 0,0:07:32.21,0:07:34.50,Default,,0,0,0,,Drew, if this is a game, it's rigged.
+Dialogue: 0,0:07:41.88,0:07:44.88,Default,,0,0,0,,So, we cause a distraction here,
+Dialogue: 0,0:07:44.96,0:07:47.59,Default,,0,0,0,,then enter with a small force here.
+Dialogue: 0,0:07:47.67,0:07:49.75,Default,,0,0,0,,Leopold won't see us coming.
+Dialogue: 0,0:07:49.84,0:07:51.13,Default,,0,0,0,,What is this?
+Dialogue: 0,0:07:51.21,0:07:53.96,Default,,0,0,0,,- Your Majesty…\N- We plan to storm the keep.
+Dialogue: 0,0:07:54.05,0:07:56.13,Default,,0,0,0,,So you're still letting Leopold\Ncall the tune.
+Dialogue: 0,0:07:56.21,0:08:00.42,Default,,0,0,0,,I agree the plan is rash,\Nbut Mikkel deserves our loyalty.
+Dialogue: 0,0:08:00.51,0:08:01.93,Default,,0,0,0,,There will be no Council left
+Dialogue: 0,0:08:02.01,0:08:04.47,Default,,0,0,0,,if we don't prepare\Nfor whatever Leopold is planning.
+Dialogue: 0,0:08:04.55,0:08:07.34,Default,,0,0,0,,Leopold is arrogant, nothing more.
+Dialogue: 0,0:08:07.42,0:08:11.75,Default,,0,0,0,,Tonight,\NI'll wipe that smirk off his face.
+Dialogue: 0,0:08:19.46,0:08:21.13,Default,,0,0,0,,Okay, first to race to the bottom,
+Dialogue: 0,0:08:21.21,0:08:23.63,Default,,0,0,0,,claim a bronze ring,\Nthen back to the top wins.
+Dialogue: 0,0:08:23.71,0:08:24.71,Default,,0,0,0,,Simple.
+Dialogue: 0,0:08:24.80,0:08:25.84,Default,,0,0,0,,Simple?
+Dialogue: 0,0:09:00.09,0:09:01.38,Default,,0,0,0,,This ain't so bad.
+Dialogue: 0,0:09:05.09,0:09:07.72,Default,,0,0,0,,That's enough excitement for me.
+Dialogue: 0,0:09:07.80,0:09:11.84,Default,,0,0,0,,Perhaps you could help\Na tired old man to find his quarters?
+Dialogue: 0,0:09:11.92,0:09:12.80,Default,,0,0,0,,Come on.
+Dialogue: 0,0:09:17.96,0:09:18.79,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:09:19.30,0:09:23.93,Default,,0,0,0,,Just like your father.\NHe nearly lost the race here too.
+Dialogue: 0,0:09:46.38,0:09:48.80,Default,,0,0,0,,Hey! What's going on?
+Dialogue: 0,0:09:52.55,0:09:53.72,Default,,0,0,0,,What was that?
+Dialogue: 0,0:09:53.80,0:09:57.72,Default,,0,0,0,,Didn't I say? The tunnels shift.\NYou never know in whose favor.
+Dialogue: 0,0:10:06.76,0:10:08.47,Default,,0,0,0,,Aha!
+Dialogue: 0,0:10:11.63,0:10:12.88,Default,,0,0,0,,It's not over yet.
+Dialogue: 0,0:10:17.96,0:10:18.96,Default,,0,0,0,,Hey!
+Dialogue: 0,0:10:28.59,0:10:32.80,Default,,0,0,0,,- His father was much the same at his age.\N- What, irresponsible?
+Dialogue: 0,0:10:32.88,0:10:35.59,Default,,0,0,0,,A boy. He'll grow out of it.
+Dialogue: 0,0:10:50.80,0:10:52.30,Default,,0,0,0,,What in the world?
+Dialogue: 0,0:10:54.05,0:10:55.84,Default,,0,0,0,,Drew!
+Dialogue: 0,0:10:58.71,0:11:00.88,Default,,0,0,0,,Ugh! I knew this was a bad idea!
+Dialogue: 0,0:11:12.88,0:11:16.05,Default,,0,0,0,,Did you see that?\NHe let Drew take the lead.
+Dialogue: 0,0:11:16.13,0:11:18.84,Default,,0,0,0,,Conrad always did aim to please.
+Dialogue: 0,0:11:18.92,0:11:20.42,Default,,0,0,0,,Something's not right here.
+Dialogue: 0,0:11:42.13,0:11:43.30,Default,,0,0,0,,I did it!
+Dialogue: 0,0:11:43.38,0:11:45.96,Default,,0,0,0,,The Wolf wins!
+Dialogue: 0,0:11:49.05,0:11:52.18,Default,,0,0,0,,Congratulations, Drew the Victorious!
+Dialogue: 0,0:12:02.17,0:12:05.84,Default,,0,0,0,,Now, we'll need three more by nightfall.\NCan it be done?
+Dialogue: 0,0:12:05.92,0:12:07.88,Default,,0,0,0,,You're making catapults?
+Dialogue: 0,0:12:07.96,0:12:12.42,Default,,0,0,0,,These men should be making boats\Nto evacuate the people.
+Dialogue: 0,0:12:12.51,0:12:15.55,Default,,0,0,0,,When I've laid waste to Leopold's keep,
+Dialogue: 0,0:12:15.63,0:12:19.42,Default,,0,0,0,,the only thing that people\Nneed worry about is how best to celebrate.
+Dialogue: 0,0:12:19.51,0:12:21.01,Default,,0,0,0,,You are wrong, Bergan.
+Dialogue: 0,0:12:21.09,0:12:24.13,Default,,0,0,0,,And if you won't listen to me,\NI'll show you.
+Dialogue: 0,0:12:25.01,0:12:27.89,Default,,0,0,0,,Get back to your work.
+Dialogue: 0,0:12:38.30,0:12:40.76,Default,,0,0,0,,Boo!
+Dialogue: 0,0:12:42.46,0:12:46.21,Default,,0,0,0,,This isn't happening.\NI can't hear you. No one is here.
+Dialogue: 0,0:12:49.59,0:12:52.47,Default,,0,0,0,,Who are you talking to if no one is here?
+Dialogue: 0,0:12:54.88,0:12:59.38,Default,,0,0,0,,{\an8}Careful. You wouldn't want\Nanother terrible accident.
+Dialogue: 0,0:12:59.46,0:13:02.54,Default,,0,0,0,,{\i1}Redmire, Redmire Fields of home{\i0}
+Dialogue: 0,0:13:02.63,0:13:05.51,Default,,0,0,0,,{\i1}Redmire, Redmire{\i0}\N{\i1}The Boarlord's throne {\i0}
+Dialogue: 0,0:13:05.59,0:13:08.05,Default,,0,0,0,,{\i1}Redmire, Redmire {\i0}
+Dialogue: 0,0:13:08.13,0:13:09.96,Default,,0,0,0,,{\i1}Fields of--{\i0}
+Dialogue: 0,0:13:10.05,0:13:12.72,Default,,0,0,0,,The, uh, queen has summoned you, my lord.
+Dialogue: 0,0:13:15.88,0:13:16.76,Default,,0,0,0,,At once.
+Dialogue: 0,0:13:29.76,0:13:32.09,Default,,0,0,0,,So, the Wolves remain unbeaten.
+Dialogue: 0,0:13:32.17,0:13:35.05,Default,,0,0,0,,I just dug deep and thought about Wergar.
+Dialogue: 0,0:13:35.13,0:13:36.92,Default,,0,0,0,,They do say you're the image of him.
+Dialogue: 0,0:13:37.01,0:13:40.64,Default,,0,0,0,,And just like him,\Nyou'll have a victory feast to remember.
+Dialogue: 0,0:13:42.76,0:13:44.55,Default,,0,0,0,,Well, did you see me win?
+Dialogue: 0,0:13:44.63,0:13:46.38,Default,,0,0,0,,I saw Conrad let you win.
+Dialogue: 0,0:13:46.46,0:13:47.67,Default,,0,0,0,,What? No way.
+Dialogue: 0,0:13:47.76,0:13:49.93,Default,,0,0,0,,Let's just find Gretchen\Nbefore it's too late.
+Dialogue: 0,0:13:50.01,0:13:51.22,Default,,0,0,0,,That's why I did the race.
+Dialogue: 0,0:13:51.30,0:13:53.84,Default,,0,0,0,,If we want to find her,\Nwe need Conrad onside.
+Dialogue: 0,0:13:53.92,0:13:55.59,Default,,0,0,0,,Look, I tried to tell you about him.
+Dialogue: 0,0:13:55.67,0:13:59.25,Default,,0,0,0,,All you tell me is, "Be more like a king."\NThat's what I'm doing.
+Dialogue: 0,0:13:59.34,0:14:02.47,Default,,0,0,0,,Oh, we both know\Nthis race wasn't about being king.
+Dialogue: 0,0:14:02.55,0:14:06.22,Default,,0,0,0,,It's about avoiding your responsibilities…\Navoiding me.
+Dialogue: 0,0:14:06.30,0:14:08.51,Default,,0,0,0,,I can't win with you, can I?
+Dialogue: 0,0:14:08.59,0:14:10.76,Default,,0,0,0,,You were mad because\NI put you first in Haggard.
+Dialogue: 0,0:14:10.84,0:14:13.01,Default,,0,0,0,,- Now you're mad because--\N- No, Drew, listen.
+Dialogue: 0,0:14:13.09,0:14:15.63,Default,,0,0,0,,No. I don't care what you have to say.
+Dialogue: 0,0:14:16.67,0:14:18.88,Default,,0,0,0,,Forget it. I'll look for Gretchen myself.
+Dialogue: 0,0:14:29.76,0:14:32.84,Default,,0,0,0,,You were right about the race.\NHe's eating out of my hand.
+Dialogue: 0,0:14:32.92,0:14:36.46,Default,,0,0,0,,- He won't see it coming.\N- No! {\i1}You {\i0}won't see it coming.
+Dialogue: 0,0:14:36.55,0:14:39.84,Default,,0,0,0,,Drew will never be fooled\Nby a show pony like you.
+Dialogue: 0,0:14:44.42,0:14:48.09,Default,,0,0,0,,You give that mongrel\Nmore credit than he deserves.
+Dialogue: 0,0:14:48.17,0:14:53.25,Default,,0,0,0,,By tonight,\NDrew Ferran will be cowering at my feet.
+Dialogue: 0,0:14:56.13,0:14:59.21,Default,,0,0,0,,Bergan, Vega, thank you for joining us.
+Dialogue: 0,0:14:59.30,0:15:01.38,Default,,0,0,0,,What is it you want me to see so urgently?
+Dialogue: 0,0:15:01.46,0:15:04.04,Default,,0,0,0,,Highcliff's biggest vulnerability.
+Dialogue: 0,0:15:04.13,0:15:07.80,Default,,0,0,0,,Hector, tell Bergan\Nhow many houses could ally with Leopold
+Dialogue: 0,0:15:07.88,0:15:09.34,Default,,0,0,0,,and attack our borders.
+Dialogue: 0,0:15:09.42,0:15:11.75,Default,,0,0,0,,Ten houses in Lyssia itself.
+Dialogue: 0,0:15:11.84,0:15:13.88,Default,,0,0,0,,Um, first the Crowlords--
+Dialogue: 0,0:15:13.96,0:15:17.42,Default,,0,0,0,,Lucas is the only enemy\Nto escape the capital,
+Dialogue: 0,0:15:17.51,0:15:21.30,Default,,0,0,0,,and he won't have had time\Nto raise one army, let alone ten.
+Dialogue: 0,0:15:21.38,0:15:23.59,Default,,0,0,0,,I don't know. I smell trouble.
+Dialogue: 0,0:15:23.67,0:15:25.00,Default,,0,0,0,,We focus on the keep
+Dialogue: 0,0:15:25.09,0:15:27.97,Default,,0,0,0,,and end Leopold's tyranny\Nonce and for all.
+Dialogue: 0,0:15:28.05,0:15:30.30,Default,,0,0,0,,We should be looking outwards, not in.
+Dialogue: 0,0:15:30.38,0:15:31.21,Default,,0,0,0,,Vega, go.
+Dialogue: 0,0:15:31.30,0:15:33.88,Default,,0,0,0,,If you see ships approaching,\Nsend a raven.
+Dialogue: 0,0:15:33.96,0:15:34.88,Default,,0,0,0,,Your Majesty.
+Dialogue: 0,0:15:36.26,0:15:38.93,Default,,0,0,0,,Do you not see that this is a distraction?
+Dialogue: 0,0:15:39.01,0:15:40.64,Default,,0,0,0,,Let me storm the keep.
+Dialogue: 0,0:15:40.71,0:15:45.42,Default,,0,0,0,,- If by some crazy chance we lose, then--\N- Hear us out. Go on, Hector.
+Dialogue: 0,0:15:45.51,0:15:47.43,Default,,0,0,0,,Uh…
+Dialogue: 0,0:15:48.38,0:15:50.05,Default,,0,0,0,,Hello, brother.
+Dialogue: 0,0:15:51.26,0:15:53.72,Default,,0,0,0,,- Hector.\N- No, it's not possible.
+Dialogue: 0,0:15:54.96,0:15:56.21,Default,,0,0,0,,No, no, Bergan. Wait.
+Dialogue: 0,0:15:56.30,0:15:58.13,Default,,0,0,0,,I'm sorry, Your Majesty.
+Dialogue: 0,0:15:58.21,0:16:02.46,Default,,0,0,0,,You are free to indulge this paranoia,\Nbut I have work to do.
+Dialogue: 0,0:16:04.46,0:16:06.38,Default,,0,0,0,,No.
+Dialogue: 0,0:16:06.46,0:16:08.79,Default,,0,0,0,,Hector, it's okay. It's all right.
+Dialogue: 0,0:16:09.59,0:16:10.97,Default,,0,0,0,,Calm now, Hector.
+Dialogue: 0,0:16:17.96,0:16:21.25,Default,,0,0,0,,A feast this size\Ncould feed half the Romari camp.
+Dialogue: 0,0:16:22.92,0:16:23.96,Default,,0,0,0,,Ahh.
+Dialogue: 0,0:16:24.05,0:16:25.01,Default,,0,0,0,,Hm.
+Dialogue: 0,0:16:26.21,0:16:28.09,Default,,0,0,0,,Uh, where's our guest of honor?
+Dialogue: 0,0:16:33.01,0:16:34.76,Default,,0,0,0,,What are you doing?
+Dialogue: 0,0:16:34.84,0:16:37.01,Default,,0,0,0,,Leaving, just as soon as I get my staff.
+Dialogue: 0,0:16:52.63,0:16:57.05,Default,,0,0,0,,Whitley, you heard Conrad.\NHe'll help us if we play along.
+Dialogue: 0,0:16:57.13,0:16:59.63,Default,,0,0,0,,- So come back to the party.\N{\i1}- Your {\i0}party.
+Dialogue: 0,0:16:59.71,0:17:02.21,Default,,0,0,0,,You go enjoy it. Don't you worry about me.
+Dialogue: 0,0:17:02.30,0:17:05.72,Default,,0,0,0,,- I do, though, don't I?\N- Well, don't. I can handle myself.
+Dialogue: 0,0:17:05.80,0:17:06.80,Default,,0,0,0,,I know that!
+Dialogue: 0,0:17:06.88,0:17:10.09,Default,,0,0,0,,Look, people only worry about people\Nwhen they care about those people,
+Dialogue: 0,0:17:10.17,0:17:13.63,Default,,0,0,0,,even if those people don't care\Nhow much other people care about them. I…
+Dialogue: 0,0:17:13.71,0:17:14.92,Default,,0,0,0,,Bye, Drew.
+Dialogue: 0,0:17:15.01,0:17:16.76,Default,,0,0,0,,Hey, Whitley!
+Dialogue: 0,0:17:18.21,0:17:19.75,Default,,0,0,0,,I told you in Haggard
+Dialogue: 0,0:17:19.84,0:17:23.05,Default,,0,0,0,,that you're the most important thing\Nto me, and I meant it.
+Dialogue: 0,0:17:23.13,0:17:25.34,Default,,0,0,0,,I will always put you first.
+Dialogue: 0,0:17:26.42,0:17:29.30,Default,,0,0,0,,Why else do you think I chickened out\Non proposing to Gretchen?
+Dialogue: 0,0:17:29.38,0:17:31.34,Default,,0,0,0,,You did?
+Dialogue: 0,0:17:32.96,0:17:34.38,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:17:35.30,0:17:36.63,Default,,0,0,0,,What…?
+Dialogue: 0,0:17:37.13,0:17:38.92,Default,,0,0,0,,Gretchen?
+Dialogue: 0,0:17:40.09,0:17:42.17,Default,,0,0,0,,Ah-ah-ah, Princess.
+Dialogue: 0,0:17:42.26,0:17:43.84,Default,,0,0,0,,You'll spoil the surprise.
+Dialogue: 0,0:17:48.05,0:17:49.47,Default,,0,0,0,,It's a trap!
+Dialogue: 0,0:17:50.96,0:17:51.88,Default,,0,0,0,,The Catlords!
+Dialogue: 0,0:17:52.67,0:17:56.96,Default,,0,0,0,,Broghan. Drew, you've got to run. Now.
+Dialogue: 0,0:18:06.67,0:18:08.71,Default,,0,0,0,,Send the raven!
+Dialogue: 0,0:18:09.96,0:18:11.50,Default,,0,0,0,,Bergan's for it now.
+Dialogue: 0,0:18:12.96,0:18:16.38,Default,,0,0,0,,Now, once Manfred confirms\Nall is in place,
+Dialogue: 0,0:18:16.46,0:18:19.50,Default,,0,0,0,,you must approve the order, Your Majesty.
+Dialogue: 0,0:18:19.59,0:18:22.17,Default,,0,0,0,,Let us end this, once and for--
+Dialogue: 0,0:18:22.88,0:18:27.42,Default,,0,0,0,,Vega's raven.\NLeopold has summoned the rest of his clan.
+Dialogue: 0,0:18:27.51,0:18:28.55,Default,,0,0,0,,No.
+Dialogue: 0,0:18:28.63,0:18:30.63,Default,,0,0,0,,The Catlords are here.
+Dialogue: 0,0:18:32.17,0:18:34.75,Default,,0,0,0,,They gain nothing by killing us.\NYou, on the other hand…
+Dialogue: 0,0:18:34.84,0:18:37.01,Default,,0,0,0,,- I'm not running again!\N- This is different.
+Dialogue: 0,0:18:37.09,0:18:39.59,Default,,0,0,0,,You have to save yourself.\NYou're too important.
+Dialogue: 0,0:18:39.67,0:18:41.84,Default,,0,0,0,,No! I am not leaving you again.
+Dialogue: 0,0:18:45.09,0:18:46.47,Default,,0,0,0,,What?
+Dialogue: 0,0:18:49.67,0:18:51.92,Default,,0,0,0,,- What are you doing?\N- I'm putting you first.
+Dialogue: 0,0:18:52.55,0:18:55.55,Default,,0,0,0,,Whitley!
+Dialogue: 0,0:19:10.05,0:19:13.72,Default,,0,0,0,,I tried to do this the easy way,\Nbut clearly I was wasting my breath.
+Dialogue: 0,0:19:13.80,0:19:15.63,Default,,0,0,0,,I suggest you surrender.
+Dialogue: 0,0:19:16.21,0:19:17.42,Default,,0,0,0,,Never!
+Dialogue: 0,0:19:19.30,0:19:20.47,Default,,0,0,0,,As you wish.
